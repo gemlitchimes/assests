@@ -1,0 +1,47 @@
+name: Build careAssets manifest
+
+on:
+  push:
+    paths:
+      - 'careAssets/**'
+      - '!.github/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate manifest.json
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const path = require("node:path");
+            const root = path.resolve("careAssets");
+            const slots = ["bg","body","body_acc","bottom","face_acc","head_acc","outfit","shoes","top"];
+            const out = {};
+            for (const slot of slots) {
+              const dir = path.join(root, slot);
+              out[slot] = fs.existsSync(dir)
+                ? fs.readdirSync(dir)
+                    .filter(f => f.toLowerCase().endsWith(".png"))
+                    .map(f => f.slice(0, -4))
+                    .sort((a, b) => a.localeCompare(b))
+                : [];
+            }
+            fs.writeFileSync(path.join(root, "manifest.json"), JSON.stringify(out, null, 2) + "\n");
+          '
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add careAssets/manifest.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update careAssets manifest [skip ci]"
+            git push
+          fi
