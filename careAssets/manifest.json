@@ -22,12 +22,24 @@
     "Quần boxer",
     "Quần jeans lửng",
     "Quần ngủ xanh",
+    "Quần nhung tăm",
+    "Quần nỉ xám",
+    "Quần shorts kaki",
     "Quần tây đen"
   ],
-  "face_acc": [],
-  "head_acc": [],
+  "face_acc": [
+    "Băng cá nhân dán mũi",
+    "Bịt mắt ngủ",
+    "Khẩu trang đen",
+    "Kính gọng kim loại",
+    "Kính râm"
+  ],
+  "head_acc": [
+    "Cài tai mèo"
+  ],
   "outfit": [
     "Áo dài",
+    "Chú rể",
     "Hầu gái",
     "Hiệp sĩ",
     "Shipper",
@@ -35,12 +47,18 @@
     "Sonmex"
   ],
   "shoes": [
+    "Dép bông tai gấu",
+    "Dép lào",
+    "Dép lê",
     "Giày bốt",
     "Giày loafers",
     "Giày sneaker trắng"
   ],
   "top": [
+    "Áo cổ lọ",
     "Áo ngủ xanh",
+    "Áo polo",
+    "Áo sơ mi linen",
     "Áo sơ mi phối sweater",
     "Áo thun boxy xám",
     "Áo thun trắng phối sơ mi"
