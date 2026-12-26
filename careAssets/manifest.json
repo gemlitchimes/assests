@@ -20,12 +20,14 @@
   "body_acc": [],
   "bottom": [
     "Quần boxer",
+    "Quần jeans dài",
     "Quần jeans lửng",
     "Quần ngủ xanh",
     "Quần nhung tăm",
     "Quần nỉ xám",
     "Quần shorts kaki",
-    "Quần tây đen"
+    "Quần tây đen",
+    "Quần túi hộp"
   ],
   "face_acc": [
     "Băng cá nhân dán mũi",
@@ -34,7 +36,8 @@
     "Kíng gọng tròn",
     "Kính gọng kim loại",
     "Kính râm",
-    "Má trái tim"
+    "Má trái tim",
+    "Ria mép"
   ],
   "head_acc": [
     "Băng đô nơ",
@@ -46,9 +49,14 @@
   "outfit": [
     "Áo bà ba",
     "Áo dài",
+    "Bồi bàn",
     "Chú rể",
+    "Đi biển",
     "Hầu gái",
     "Hiệp sĩ",
+    "Hồi chiều trời mưa",
+    "Nam sinh thanh lịch",
+    "Phi hành gia",
     "Quấn lá chuối",
     "Shipper",
     "Siêu nhân",
@@ -58,6 +66,7 @@
     "Dép bông tai gấu",
     "Dép lào",
     "Dép lê",
+    "Dép tổ ong",
     "Giày bốt",
     "Giày loafers",
     "Giày sneaker trắng"
@@ -66,9 +75,11 @@
     "Áo cổ lọ",
     "Áo ngủ xanh",
     "Áo polo",
+    "Áo sọc thủy thủ",
     "Áo sơ mi linen",
     "Áo sơ mi phối sweater",
     "Áo thun boxy xám",
-    "Áo thun trắng phối sơ mi"
+    "Áo thun trắng phối sơ mi",
+    "Cardigan caro"
   ]
 }
