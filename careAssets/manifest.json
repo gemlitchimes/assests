@@ -35,6 +35,7 @@
     "Khẩu trang đen",
     "Kíng gọng tròn",
     "Kính gọng kim loại",
+    "Kính không gọng",
     "Kính râm",
     "Má trái tim",
     "Ria mép"
@@ -49,8 +50,11 @@
   "outfit": [
     "Áo bà ba",
     "Áo dài",
+    "Bảo bối à",
+    "Boy phố",
     "Bồi bàn",
     "Chú rể",
+    "Dạ tiệc",
     "Đi biển",
     "Hầu gái",
     "Hiệp sĩ",
@@ -60,6 +64,7 @@
     "Quấn lá chuối",
     "Shipper",
     "Siêu nhân",
+    "Sói hoang hư hỏng cưa đổ trái tim của những cô gái nóng bỏng",
     "Sonmex"
   ],
   "shoes": [
@@ -69,7 +74,8 @@
     "Dép tổ ong",
     "Giày bốt",
     "Giày loafers",
-    "Giày sneaker trắng"
+    "Giày sneaker trắng",
+    "Giày sneaker trắng xanh"
   ],
   "top": [
     "Áo cổ lọ",
